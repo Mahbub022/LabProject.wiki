@@ -14,6 +14,6 @@ The Documentation Using Javadoc for the Cardiac Recorder Android app includes de
 
 
 
-Next Page: [Workflow](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Workflow)
+Next Page: [Workflow](https://github.com/Mahbub022/LabProject/wiki/WorkFlow)
 
-Previous Page: [Mockup Design](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/Mockup-Design)
+Previous Page: [Mockup Design](https://github.com/Mahbub022/LabProject/wiki/MockUp-Design)
