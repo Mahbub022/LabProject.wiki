@@ -4,7 +4,7 @@ The complete UI mockup design is given below. The Design was created using Canva
 ![UI_MOCK_PNG](https://github.com/RaiYan163/pictures/blob/main/UI_MOCKUP_PNG.png)
 
 ## Video
-The Recorded video of the entire operational app is given [here](youtube.com)
+The Recorded video of the entire operational app is given [here](https://drive.google.com/drive/folders/1NIQMxSC1rxcrnCNYuPeqmM2DNjFuwSJw)
 
 Next Page: [Documentation Using Javadoc](https://github.com/Mahbub022/LabProject/wiki/JavaDoc-Documentation)
 
