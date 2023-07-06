@@ -26,4 +26,4 @@ We appreciate your interest and support for CardiRec! If you have any questions 
 <br>
 Happy tracking and managing health data with CardRec!
 
-**Next Page:**  Work Distribution
+**Next Page:** [Work Distribution](https://github.com/Mahbub022/LabProject/wiki/Work-Distribution)
