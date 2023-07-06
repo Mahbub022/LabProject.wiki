@@ -9,7 +9,10 @@ Easily capture and store systolic pressure, diastolic pressure, heart rate, date
 Alert System: Get instant alerts and visual indicators when measurements exceed predefined danger levels, helping you identify critical health conditions quickly.
 ### Comment and Analysis 
 Add comments to each measurement to provide additional context. Analyze trends and patterns in the recorded data to gain valuable insights into patient health.
-### Realtime Database CardiRec is connected to a real time database, where you can save your  medi data online and can access it anytime anywhere!
+### Realtime Database 
+CardiRec is connected to a real time database, where you can save your  medi data online and can access it anytime anywhere!
+
+<hr>
 
 Whether you are a medical professional or a caregiver, CardiRec empowers you to efficiently monitor and manage patient health data, enabling better decision-making and improved patient care.
 
