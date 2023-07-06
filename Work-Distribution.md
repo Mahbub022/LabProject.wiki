@@ -5,6 +5,6 @@
 # To Do List
 <give to do list link here>
 
-**Next Page:** [UML(Unified Modeling Language) Design](https://github.com/sunzidulislam/Cardiac-Recorder/wiki/UML(Unified-Modeling-Language)-Design)
+**Next Page:** [UML(Unified Modeling Language) Design](https://github.com/Mahbub022/LabProject/wiki/UML-design)
 
-**Previous Page:** [Home](https://github.com/sunzidulislam/Cardiac-Recorder/wiki)
+**Previous Page:** [Home](https://github.com/Mahbub022/LabProject/wiki)
