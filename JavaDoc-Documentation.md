@@ -1,16 +1,16 @@
 The Documentation Using Javadoc for the Cardiac Recorder Android app includes detailed information about the UserClass and RecordList Java classes.
 
 # Items Documentation
-[Item](https://github.com/Mahbub022/LabProject/blob/main/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/Items.html)
+[Item](https://mahbub022.github.io/LabProject/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/Items.html)
 
 # MainActivity Documentation
-[MainActivity](https://github.com/Mahbub022/LabProject/blob/main/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/MainActivity.html)
+[MainActivity](https://mahbub022.github.io/LabProject/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/MainActivity.html)
 
 # MyAdapter Documentation
-[MyAdapter](https://github.com/Mahbub022/LabProject/blob/main/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/MyAdapter.html)
+[MyAdapter](https://mahbub022.github.io/LabProject/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/MyAdapter.html)
 
 # UI test Documentation
-[UI_test](https://github.com/Mahbub022/LabProject/blob/main/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/UI_Test.html)
+[UI_test](https://mahbub022.github.io/LabProject/CardiacRecorder/Javacdoc/com/example/cardiacrecorder/MyAdapter.html)
 
 
 
